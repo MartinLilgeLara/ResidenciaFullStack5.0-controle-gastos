@@ -1,1 +1,7 @@
-Nome    Descrição 	Categoria	Data 	Valor 	Método
+Nome  	|  Descrição  | Categoria   |  Data    |  Valor   |  Método
+---------------------------------------------------------------------
+Martin	| Pizza       | Alimentação      | 06/05/26 | 40.00      |  Crédito
+Martin	| Jogo        | Entretenimento   | 19/05/26 | 39.99      |  Pix
+Martin	| Gasolina    | Locomoção        | 20/06/26 | 125.68     |  Débito
+Martin	| Chinelo     | Vestimenta       | 19/04/26 | 25.99      |  Pix
+Martin	| Pizza       | Alimentação      | 13/05/26 | 40.00      |  Crédito
