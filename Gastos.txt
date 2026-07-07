@@ -1,4 +1,4 @@
-Nome  	|  Descrição  | Categoria   |  Data    |  Valor   |  Método
+Nome  	|  Descrição  | Categoria        |  Data    |  Valor     |  Método
 ---------------------------------------------------------------------
 Martin	| Pizza       | Alimentação      | 06/05/26 | 40.00      |  Crédito
 Martin	| Jogo        | Entretenimento   | 19/05/26 | 39.99      |  Pix
